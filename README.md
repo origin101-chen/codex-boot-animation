@@ -5,7 +5,7 @@
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.x-512BD4)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-![预览](docs/poster.jpg)
+![预览](docs/preview.gif)
 
 一个给 **ChatGPT 桌面版 / Codex** 用的开机片头动画：启动应用时先播 7.6 秒无声动画，播放完淡出，进入正常的 Codex 界面。
 
