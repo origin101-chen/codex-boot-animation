@@ -1,0 +1,13 @@
+# 构建产物
+Start-Codex.exe
+
+# 运行时不需要提交的资源（由 Release 提供）
+Codex.mp4
+tail.jpg
+
+# Windows / 编辑器
+Thumbs.db
+desktop.ini
+.vs/
+*.user
+*.suo
