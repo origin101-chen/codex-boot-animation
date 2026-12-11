@@ -1,5 +1,10 @@
 # Codex 启动动画
 
+[![Release](https://img.shields.io/github/v/release/origin101-chen/codex-boot-animation)](https://github.com/origin101-chen/codex-boot-animation/releases)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4)
+![.NET](https://img.shields.io/badge/.NET%20Framework-4.x-512BD4)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 ![预览](docs/poster.jpg)
 
 一个给 **ChatGPT 桌面版 / Codex** 用的开机片头动画：启动应用时先播 7.6 秒无声动画，播放完淡出，进入正常的 Codex 界面。
@@ -11,7 +16,9 @@
 
 ## 下载
 
-到 [Releases](../../releases) 页面下载 `codex-boot-animation-windows-x64.zip`，解压后即可使用。
+**[⬇ 下载 codex-boot-animation-windows-x64.zip](https://github.com/origin101-chen/codex-boot-animation/releases/latest)**（Release 页面，约 12 MB）
+
+解压后即可使用。
 
 ## 使用方法（Windows）
 
