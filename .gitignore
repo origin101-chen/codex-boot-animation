@@ -1,4 +1,5 @@
 # 构建产物
+CodexTheme.exe
 Start-Codex.exe
 
 # 运行时不需要提交的资源（由 Release 提供）
